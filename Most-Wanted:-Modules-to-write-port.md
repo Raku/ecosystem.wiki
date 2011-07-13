@@ -4,9 +4,9 @@
 + Email::MIME
 + HTTP::Response (and likely HTTP::Request too). LWP::Simple is evolving and evolving, so maybe there's a need for a full-blown LWP? (Of course! Preferably with JavaScript handling at some point..)
 + SSL
-+ Digest::* (preferably with a unified API)
++ Digest::* (preferably with a unified API) - MD5 seems to be there already
 + All the boring stuff like PDF, Excel etc
-+ Data formats of all kinds from JSON, XML, SOAP, CSV, YouNameIt (ideally Grammar - validating - generating - parsing - the whole range)
++ Data formats of all kinds from SOAP, CSV, YouNameIt (ideally Grammar - validating - generating - parsing - the whole range)
 + Net::* - all kinds of networking stuff
 + A common widget set (Qt, Gtk)
 + Something like either GD, Imager or Image Magick
