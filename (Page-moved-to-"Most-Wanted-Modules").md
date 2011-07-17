@@ -1,1 +1,0 @@
-This page has been moved to [Most Wanted Modules](https://github.com/perl6/ecosystem/wiki/Most-Wanted-Modules)
