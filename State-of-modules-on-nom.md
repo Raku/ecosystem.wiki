@@ -4,6 +4,8 @@
 + IoC
 + ufo
 + Text::Tabs
++ XML::Writer
++ SVG
 
 # Broken (failing tests):
 + ABC
@@ -38,6 +40,10 @@
 + URI                – Malformed $*PKGDECL at line 46, near "=> $init_g"
                        Typed arrays/hashes/callables not yet implemented at line 45, near ", Bool :$n"
 + Text::Wrap         – Method 'rxtype' not found for invocant of class 'PAST;Regex'
++ SVG::Plot          - PAST::Compiler can't compile node of type SVG::Plot::AxisPosition
+
+# Depends on a broken module:
+Math::Model          - SVG::Plot
 
 # No data:
 The rest of them
