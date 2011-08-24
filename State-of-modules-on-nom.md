@@ -2,6 +2,7 @@
 + Acme::Meow
 + Benchmark
 + File::Tools
++ IO::Select
 + IoC
 + Math::RungeKutta
 + SVG
