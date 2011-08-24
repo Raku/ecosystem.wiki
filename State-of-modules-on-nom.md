@@ -1,5 +1,6 @@
 # Working:
 + Acme::Meow
++ File::Tools
 + IoC
 + Math::RungeKutta
 + SVG
@@ -30,7 +31,6 @@
 + Algorithm::Viterbi – doesn't build: Method 'list' not found for invocant of class 'Undef'
 + CGI::Application   – Symbol '$callback' not predeclared in <anonymous> (lib/CGI/Application.pm:62)
 + Digest::SHA256     – Confused at line 3, near "module Dig"
-+ File::Tools        – Could not find sub &warn
 + Hash::Has          – Null PMC access in set_pmc_keyed()
 + HashConfig         – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
 + JSON::RPC          – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
