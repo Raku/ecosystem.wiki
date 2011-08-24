@@ -15,7 +15,7 @@
 + Algorithm::Soundex
 + Algorithm::Diff
 + BSON
-+ Config::INI
++ Config::INI (action methods in grammars NYI)
 + DateTime::Parse
 + DateTime::Utils
 + Digest::Sum
