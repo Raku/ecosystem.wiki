@@ -6,6 +6,7 @@
 + Text::Tabs
 + XML::Writer
 + SVG
++ Math::RungeKutta
 
 # Broken (failing tests):
 + ABC
