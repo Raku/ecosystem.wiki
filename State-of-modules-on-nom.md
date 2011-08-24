@@ -24,6 +24,7 @@
 + MIME::Base64
 + Math::Quaternion
 + Numbers::Ordinal
++ Math::Prime
  
 # Broken (don't build):
 + Algorithm::Viterbi – doesn't build: Method 'list' not found for invocant of class 'Undef'
