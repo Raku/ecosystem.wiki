@@ -42,6 +42,7 @@
                        Typed arrays/hashes/callables not yet implemented at line 45, near ", Bool :$n"
 + Text::Wrap         – Method 'rxtype' not found for invocant of class 'PAST;Regex'
 + SVG::Plot          - PAST::Compiler can't compile node of type SVG::Plot::AxisPosition
++ CGI::Application   - Symbol '$callback' not predeclared in <anonymous> (lib/CGI/Application.pm:62)
 
 # Depends on a broken module:
 Math::Model          - SVG::Plot
