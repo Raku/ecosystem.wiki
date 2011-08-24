@@ -3,6 +3,7 @@
 + Term::ANSIColor
 + IoC
 + ufo
++ Text::Tabs
 
 # Broken (failing tests):
 + ABC
@@ -36,6 +37,7 @@
 + Text::Diff         – Confused at line 1, near "package Te"
 + URI                – Malformed $*PKGDECL at line 46, near "=> $init_g"
                        Typed arrays/hashes/callables not yet implemented at line 45, near ", Bool :$n"
++ Text::Wrap         – Method 'rxtype' not found for invocant of class 'PAST;Regex'
 
 # No data:
 The rest of them
