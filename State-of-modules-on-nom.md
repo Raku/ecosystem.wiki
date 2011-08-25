@@ -1,3 +1,5 @@
+(please keep the list sorted)
+
 # Working:
 + Acme::Meow
 + Benchmark
@@ -23,10 +25,11 @@
 + String::CRC32
 + Exemel
 + HTML::Template
++ Lingua::EN::Numbers::Ordinal
++ List::Utils
 + MIME::Base64
 + Math::Prime
 + Math::Quaternion
-+ Lingua::EN::Numbers::Ordinal
  
 # Broken (don't build):
 + Algorithm::Viterbi – doesn't build: Method 'list' not found for invocant of class 'Undef'
@@ -36,7 +39,6 @@
 + HashConfig         – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
 + JSON::RPC          – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
 + JSON::Tiny         – protoregexes not yet implemented at line 10, near ";\ntoken va"
-+ List::Utils        – Null PMC access in set_pmc_keyed()
 + Sort::Naturally    – A symbol &nsort has already been exported
 + SVG::Plot          - PAST::Compiler can't compile node of type SVG::Plot::AxisPosition
 + Test::Mock         – Cannot understand $!log in this context at line 56, near ".log-metho"
