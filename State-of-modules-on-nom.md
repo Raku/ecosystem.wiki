@@ -7,6 +7,7 @@
 + IO::Select
 + IoC
 + Math::RungeKutta
++ MIME::Base64
 + SVG
 + Term::ANSIColor
 + Text::Tabs
@@ -27,7 +28,6 @@
 + HTML::Template
 + Lingua::EN::Numbers::Ordinal
 + List::Utils
-+ MIME::Base64
 + Math::Prime
 + Math::Quaternion
  
