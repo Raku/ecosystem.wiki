@@ -18,7 +18,7 @@
 + ABC
 + Algorithm::Soundex
 + Algorithm::Diff
-+ BSON
++ BSON ("nom" branch is working)
 + Config::INI (action methods in grammars NYI)
 + DateTime::Parse
 + DateTime::Utils
@@ -39,6 +39,7 @@
 + HashConfig         – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
 + JSON::RPC          – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
 + JSON::Tiny         – protoregexes not yet implemented at line 10, near ";\ntoken va"
++ MongoDB            – One pass parse failures
 + Sort::Naturally    – A symbol &nsort has already been exported
 + SVG::Plot          - PAST::Compiler can't compile node of type SVG::Plot::AxisPosition
 + Test::Mock         – Cannot understand $!log in this context at line 56, near ".log-metho"
