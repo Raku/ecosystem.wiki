@@ -30,6 +30,7 @@
 + List::Utils
 + Math::Prime
 + Math::Quaternion
++ Text::CSV – <!before> NYI
  
 # Broken (don't build):
 + Algorithm::Viterbi – doesn't build: Method 'list' not found for invocant of class 'Undef'
