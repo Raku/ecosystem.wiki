@@ -1,4 +1,5 @@
 Insert task ideas and general ideas hier.
+We have time until Monday, November 28. The tasks have to be publish before that day. The ones added later will get published on December 16.
 
 + Porting modules from Perl 5 to Perl 6
 + Write tests for existing modules
