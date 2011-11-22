@@ -8,7 +8,7 @@ We have time until Monday, November 28. The tasks have to be publish before that
 + Write some perldocs for Perl 6 (perlintro and so)
 + Some tasks related to Bailador
 + Make a small sample application that does some small but useful thing using Bailador and maybe some other modules (perhaps MongoDB module too?)
-+ Investigate what it needs to make panda run on windows/niecza/<insert ideas here>
++ Investigate what it needs to make panda run on windows/niecza/\<insert ideas here\>
 + Port Dancer::Test (then a task like "improve Bailador to pass some Dancer tests")
 + Fix a module work on Rakudo nom
 + Find 5 modules on CPAN easy to port to Perl 6 (we can then add tasks for porting those)
