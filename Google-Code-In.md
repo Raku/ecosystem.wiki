@@ -12,6 +12,8 @@ We have time until Monday, November 28. The tasks have to be publish before that
 + Port Dancer::Test (then a task like "improve Bailador to pass some Dancer tests")
 + Fix a module work on Rakudo nom
 + Find 5 modules on CPAN easy to port to Perl 6 (we can then add tasks for porting those)
-+ Layout for http://faq.perl6.org/
 + Port Str.trans from rakudo/b to rakudo/nom
 + port modules to run on both rakudo and niecza
+
+Things that we have tasks for in the GCI web app:
++ Layout for http://faq.perl6.org/
