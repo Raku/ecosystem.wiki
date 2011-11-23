@@ -16,4 +16,5 @@ We have time until Monday, November 28. The tasks have to be publish before that
 + port modules to run on both rakudo and niecza
 
 Things that we have tasks for in the GCI web app:
+
 + Layout for http://faq.perl6.org/
