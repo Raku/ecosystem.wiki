@@ -8,6 +8,7 @@
 + File::Tools
 + gamebase
 + HTTP::Easy
++ HTTP::Server::Simple
 + HTTP::Status
 + IO::Select
 + IoC
@@ -77,7 +78,6 @@
 + GGE                – Enumeration values must be known at compile time
 + Hash::Has          – Null PMC access in set_pmc_keyed()
 + HashConfig         – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
-+ HTTP::Server::Simple – No applicable candidates found to dispatch to for 'trait_mod:<of>'
 + io-prompt         – Dynamic variable %*VM not found
 + Math::Model        – Incorrect pre-compiled version of lib/SVG/Plot.pm loaded (I believe that's a Rakudobug)
 + Math::Polynomial   - Object of type 'Sub' cannot be referenced without having been assigned a serialization context
