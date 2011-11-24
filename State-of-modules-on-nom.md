@@ -12,6 +12,7 @@
 + HTTP::Status
 + IO::Select
 + IoC
++ JSON::Tiny
 + link-c
 + lolsql (but... but it has no tests!)
 + mandelbrot
@@ -84,7 +85,6 @@
 + Math::Vector       – Unable to parse blockoid, couldn't find final '}' at line 46
 + november           – Could not find Digest::MD5
 + JSON::RPC          – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
-+ JSON::Tiny         – protoregexes not yet implemented at line 10, near ";\ntoken va"
 + Perl6-Math-Quaternion – Object of type 'Sub' cannot be referenced without having been assigned a serialization context
 + perl6-sqlite       – Could not find SQLite3:from<parrot>
 + Sort::Naturally    – A symbol &nsort has already been exported
