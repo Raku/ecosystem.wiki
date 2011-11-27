@@ -50,7 +50,7 @@
 + Math::Prime
 + Math::Quaternion
 + messagepack-pm6
-+ MIME::Types
++ MIME::Types (This used to work in nom, author is looking into it.)
 + Nonogram
 + MongoDB ("nom" branch works)
 + Perl6::Literate
@@ -77,8 +77,6 @@
 + faz                – Attribute %!components not declared in class ComponentProxy
 + form               – Missing block at line 31, near "when Align"
 + GGE                – Enumeration values must be known at compile time
-+ Hash::Has          – Null PMC access in set_pmc_keyed()
-+ HashConfig         – error:imcc:syntax error, unexpected PREG, expecting '(' ('$P1')
 + io-prompt         – Dynamic variable %*VM not found
 + Math::Model        – Incorrect pre-compiled version of lib/SVG/Plot.pm loaded (I believe that's a Rakudobug)
 + Math::Polynomial   - Object of type 'Sub' cannot be referenced without having been assigned a serialization context
@@ -113,7 +111,7 @@
 + SDL                  — NativeCall
 + Tardis               – Yapsi
 + Text::Diff           – Algorithm::Diff
-+ WWW::App             – Mime::Types
++ WWW::App             – Mime::Types (author is working on it.)
 + XXX                  – YAML
 + YAML                 – TestML
 
