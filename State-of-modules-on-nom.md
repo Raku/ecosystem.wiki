@@ -87,7 +87,6 @@
 + perl6-sqlite       – Could not find SQLite3:from<parrot>
 + Sort::Naturally    – A symbol &nsort has already been exported
 + statistics-lite    – This appears to be Perl 5 code. If you intended it to be Perl 6 code, please use a Perl 6 style package block
-+ SVG::Plot          - PAST::Compiler can't compile node of type SVG::Plot::AxisPosition
 + TestML             – Too late for semicolon form of $*PKGDECL definition at line 13, near "has $.meta"
 + Test::Mock         – Cannot understand $!log in this context at line 56, near ".log-metho"
 + Text::Diff         – Confused at line 1, near "package Te"
