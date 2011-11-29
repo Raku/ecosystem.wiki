@@ -39,7 +39,7 @@
 + Config::INI (Method 'ast' not found for invocant of class 'Nil')
 + DateTime::Parse
 + DateTime::Utils
-+ Digest::MD5
++ Digest::MD5 ("nom" branch works)
 + Exemel (Method 'nodes' not found for invocant of class 'Nil')
 + HTML::Template
 + HTTP::Client
