@@ -8,6 +8,7 @@
 + Digest::Sum
 + File::Tools
 + gamebase
++ HTML::Template
 + HTTP::Easy
 + HTTP::Server::Simple
 + HTTP::Status
@@ -41,7 +42,6 @@
 + DateTime::Utils
 + Digest::MD5 ("nom" branch works)
 + Exemel (Method 'nodes' not found for invocant of class 'Nil')
-+ HTML::Template
 + HTTP::Client
 + IRC::Utils
 + Lingua::EN::Numbers::Ordinal – only one test! Come on!
