@@ -4,6 +4,7 @@
 + Acme::Meow
 + Benchmark
 + Benchmark::Plot
++ CGI::Application
 + Digest::Sum
 + File::Tools
 + gamebase
@@ -35,7 +36,6 @@
 + Algorithm::Diff
 + Algorithm::Viterbi
 + BSON ("nom" branch works)
-+ CGI::Application
 + Config::INI (Method 'ast' not found for invocant of class 'Nil')
 + DateTime::Parse
 + DateTime::Utils
