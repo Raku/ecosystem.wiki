@@ -20,6 +20,7 @@
 + mandelbrot
 + Math::RungeKutta
 + MIME::Base64
++ MIME::Types
 + Net::IRC::Bot
 + Pod::To::HTML
 + ppm
@@ -49,7 +50,6 @@
 + Math::Prime
 + Math::Quaternion
 + messagepack-pm6
-+ MIME::Types (This used to work in nom, author is looking into it.)
 + Nonogram
 + MongoDB ("nom" branch works)
 + Perl6::Literate
