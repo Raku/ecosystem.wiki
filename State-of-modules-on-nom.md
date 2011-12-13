@@ -30,6 +30,7 @@
 + Text::Tabs
 + Tree
 + ufo
++ WWW::App
 + XML::Writer
 
 # Broken (failing tests):
@@ -110,7 +111,6 @@
 + SDL                  — NativeCall
 + Tardis               – Yapsi
 + Text::Diff           – Algorithm::Diff
-+ WWW::App             – Mime::Types (author is working on it.)
 + XXX                  – YAML
 + YAML                 – TestML
 
