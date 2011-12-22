@@ -4,6 +4,7 @@
 + Acme::Meow
 + Benchmark
 + Benchmark::Plot
++ BSON
 + CGI::Application
 + Digest::Sum
 + File::Tools
@@ -21,6 +22,7 @@
 + Math::RungeKutta
 + MIME::Base64
 + MIME::Types
++ MongoDB
 + Net::IRC::Bot
 + Pod::To::HTML
 + ppm
@@ -38,7 +40,6 @@
 + Algorithm::Soundex
 + Algorithm::Diff
 + Algorithm::Viterbi
-+ BSON ("nom" branch works)
 + Config::INI (Method 'ast' not found for invocant of class 'Nil')
 + DateTime::Parse
 + DateTime::Utils
@@ -52,7 +53,6 @@
 + Math::Quaternion
 + messagepack-pm6
 + Nonogram
-+ MongoDB ("nom" branch works)
 + Perl6::Literate
 + perl6-puppet-parser
 + Plorusin
