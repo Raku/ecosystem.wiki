@@ -7,6 +7,7 @@
 + BSON
 + CGI::Application
 + Digest::Sum
++ Exemel
 + File::Tools
 + gamebase
 + HTML::Template
@@ -44,7 +45,7 @@
 + DateTime::Parse
 + DateTime::Utils
 + Digest::MD5 ("nom" branch works)
-+ Exemel (Method 'nodes' not found for invocant of class 'Nil')
++ Flower (even the basic test fails.)
 + HTTP::Client
 + IRC::Utils
 + Lingua::EN::Numbers::Ordinal – only one test! Come on!
@@ -101,7 +102,6 @@
 
 # Depends on a broken module:
 + Cache::Memcached     – String::CRC32
-+ Flower               – Exemel
 + Math::Model          - SVG::Plot
 + MiniDBI              – NativeCall
 + IO::Prompter         - Testing
