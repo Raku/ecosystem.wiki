@@ -6,6 +6,7 @@
 + Benchmark::Plot
 + BSON
 + CGI::Application
++ DateTime::Utils (excluding DateTime::Math, which is experiencing some nom bugs.)
 + Digest::Sum
 + Exemel
 + File::Tools
@@ -43,7 +44,7 @@
 + Algorithm::Viterbi
 + Config::INI (Method 'ast' not found for invocant of class 'Nil')
 + DateTime::Parse
-+ DateTime::Utils
++ DateTime::Math (a part of DateTime::Utils)
 + Digest::MD5 ("nom" branch works)
 + Flower (even the basic test fails.)
 + HTTP::Client
