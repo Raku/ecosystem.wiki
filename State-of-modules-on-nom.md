@@ -31,6 +31,7 @@
 + ppm
 + SCGI
 + SVG
++ SVG::Plot
 + Term::ANSIColor
 + Text::Tabs
 + Tree
@@ -60,7 +61,6 @@
 + perl6-puppet-parser
 + Plorusin
 + String::CRC32
-+ SVG::Plot (segfaults when running the example from the synopsis)
 + Testing
 + Test::Builder
 + Text::CSV – Method 'at_key' not found for invocant of class 'Any'
