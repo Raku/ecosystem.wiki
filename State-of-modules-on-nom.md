@@ -21,6 +21,7 @@
 + JSON::Tiny
 + link-c
 + lolsql (but... but it has no tests!)
++ LWP::Simple
 + mandelbrot
 + Math::RungeKutta
 + MIME::Base64
@@ -36,6 +37,7 @@
 + Text::Tabs
 + Tree
 + ufo
++ URI
 + WWW::App
 + XML::Writer
 
@@ -95,8 +97,6 @@
 + Text::Diff         – Confused at line 1, near "package Te"
 + Text::Wrap         – Method 'rxtype' not found for invocant of class 'PAST;Regex'
 + Tree::Simple       – =begin must be followed by an identifier; (did you mean "=begin pod"?)
-+ URI                – Malformed $*PKGDECL at line 46, near "=> $init_g"
-                       Typed arrays/hashes/callables not yet implemented at line 45, near ", Bool :$n"
 + Vector             – Object of type 'Sub' cannot be referenced without having been assigned a serialization context
 + xml                – Unrecognized regex metacharacter (must be quoted to match literally)
 + XML::OPML          – =begin without matching =end
@@ -106,7 +106,6 @@
 + Math::Model          - SVG::Plot
 + MiniDBI              – NativeCall
 + IO::Prompter         - Testing
-+ LWP::Simple          – URI
 + MPD                  – NativeCall
 + SDL                  — NativeCall
 + Tardis               – Yapsi
