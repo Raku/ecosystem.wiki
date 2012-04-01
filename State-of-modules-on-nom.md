@@ -27,6 +27,7 @@
 + MIME::Base64
 + MIME::Types
 + MongoDB
++ MPD
 + Net::IRC::Bot
 + Pod::To::HTML
 + ppm
@@ -106,7 +107,6 @@
 + Math::Model          - SVG::Plot
 + MiniDBI              – NativeCall
 + IO::Prompter         - Testing
-+ MPD                  – NativeCall
 + SDL                  — NativeCall
 + Tardis               – Yapsi
 + Text::Diff           – Algorithm::Diff
