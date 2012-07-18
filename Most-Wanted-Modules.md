@@ -2,7 +2,7 @@
 
 + ExtUtils::Command: [[Port from Perl 5|http://search.cpan.org/perldoc?ExtUtils::Command]] (or should that be [[Shell::Command|http://search.cpan.org/perldoc?Shell::Command]]?)
 + Email::MIME
-+ HTTP::Response (and likely HTTP::Request too). LWP::Simple is evolving and evolving, so maybe there's a need for a full-blown LWP? (Of course! Preferably with JavaScript handling at some point..)
++ HTTP::Response (and likely HTTP::Request too). LWP::Simple is evolving and evolving, so maybe there's a need for a full-blown LWP? (Of course! Preferably with JavaScript handling at some point..) In the meantime, check out WWW::App, which has WWW::Response and WWW::Request as well as convenient sugar coating for even easier development.
 + SSL
 + Digest::* (preferably with a unified API) - MD5 and SHA256 already exist. What other Digests are wanted?
 + All the boring stuff like PDF, Excel etc
