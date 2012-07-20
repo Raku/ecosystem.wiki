@@ -11,7 +11,7 @@
 + A common widget set (Qt, Gtk)
 + Something like either GD, Imager or Image Magick
 + GZIP!
-+ Curses\[[*](https://github.com/softmoth/Term-Curses)], Readline - all things terminal-ish
++ Curses\[[*](https://github.com/softmoth/p6-Term-Curses)], Readline - all things terminal-ish
 + Crypto - GPG etc
 
 + [Smart::Match](http://search.cpan.org/~leont/Smart-Match-0.003/lib/Smart/Match.pm), mebbe with a bit different name?
