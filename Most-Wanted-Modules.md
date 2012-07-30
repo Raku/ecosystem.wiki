@@ -13,5 +13,7 @@
 + GZIP!
 + Curses\[[*](https://github.com/softmoth/p6-Term-Curses)], Readline - all things terminal-ish
 + Crypto - GPG etc
++ Text::Template
++ Config::Simple
 
 + [Smart::Match](http://search.cpan.org/~leont/Smart-Match-0.003/lib/Smart/Match.pm), mebbe with a bit different name?
