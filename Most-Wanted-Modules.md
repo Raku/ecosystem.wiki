@@ -1,5 +1,7 @@
 # Here be the list of modules wanted for Perl6
 
+**NOTE: This has been replaced by the [[Perl6 Most Wanted Project|https://github.com/perl6/perl6-most-wanted]]**
+
 + ExtUtils::Command: [[Port from Perl 5|http://search.cpan.org/perldoc?ExtUtils::Command]] (or should that be [[Shell::Command|http://search.cpan.org/perldoc?Shell::Command]]?)
 + Email::MIME
 + HTTP::Response (and likely HTTP::Request too). LWP::Simple is evolving and evolving, so maybe there's a need for a full-blown LWP? (Of course! Preferably with JavaScript handling at some point..) In the meantime, check out WWW::App, which has WWW::Response and WWW::Request as well as convenient sugar coating for even easier development.
