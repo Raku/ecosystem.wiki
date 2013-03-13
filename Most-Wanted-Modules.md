@@ -11,6 +11,7 @@
 + Data formats of all kinds from SOAP, CSV, YouNameIt (ideally Grammar - validating - generating - parsing - the whole range)
 + Net::* - all kinds of networking stuff
 + A common widget set (Qt, Gtk)
++ OpenGL
 + Something like either GD, Imager or Image Magick
 + GZIP!
 + Curses\[[*](https://github.com/softmoth/p6-Term-Curses)], Readline - all things terminal-ish
