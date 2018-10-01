@@ -9,7 +9,7 @@ with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 If you have modules or other projects written in Perl 6, consider
 participating. To join you should:
 * Follow the steps on https://hacktoberfest.digitalocean.com/#gettingstarted
-* Add a webhook in your repo to http://whateverable.6lang.org:4243/ with Content type: `application/json` and `Send me everything`
+* Add a webhook in your repo to http://whateverable.6lang.org:4243/ with Content type: `application/json` and `Send me everything`. The bot on [#perl6 channel](https://docs.perl6.org/webchat.html) should announce that the webhook is not set up correctly. If it doesn't, please let us know.
 
 That's it! Please be ready to help contributors and merge their PRs.
 
