@@ -1,4 +1,0 @@
-Welcome to the ecosystem wiki!
-
-See [[The Most Wanted Modules list|Most-Wanted-modules]]
-[[State of modules on the nom branch|https://github.com/perl6/ecosystem/wiki/State-of-modules-on-nom]]
