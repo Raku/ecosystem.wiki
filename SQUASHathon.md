@@ -1,4 +1,4 @@
-# Hactkoberfest Squashaton
+## Hactkoberfest Squashaton
 
 The Perl 6 community celebrates a [monthly bug squash (long)
 day](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day),
