@@ -1,13 +1,23 @@
-## Hactkoberfest Squashaton
+## Ecosystem SQUASHathon
 
 The Perl 6 community celebrates a [monthly bug squash (long)
 day](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day),
-and we make the one in Octobre coincide
+and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
-We want all the community to benefit from this, so we have created a
-procedure that makes (relatively) easy to participate in the
-Squashathon, at the same time your pull-requesters participate in
-Hacktoberfest. The main objective of this is to be aware of the
-modules people have offered, so that the bots take care of them and
-publish modifications in the Perl 6 IRC channels.
+### Maintainers
+If you have modules or other projects written in Perl 6, consider
+participating. To join you should:
+* Follow the steps on https://hacktoberfest.digitalocean.com/#gettingstarted
+* Add a webhook in your repo to http://whateverable.6lang.org:4243/ with Content type: `application/json` and `Send me everything`
+
+That's it! Please be ready to help contributors and merge their PRs.
+
+### Contributors
+If you want to participate as a contributor:
+* Read info on https://hacktoberfest.digitalocean.com/#gettingstarted
+* See issues marked with `hacktoberfest` label: https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues (some of the repositories listed there may be participating in the Hacktoberfest but not in the Squashathon, we will fix that shortly)
+
+People who participate in Hacktoberfest (and do enough PRs) will likely receive a T-shirt from DigitalOcean. *One* person (that makes most/best PRs) for the Squashathon will receive a plush camelia:
+
+![plush camelia](https://pbs.twimg.com/media/Dd6ObI_U0AA0O7U.jpg:large)
