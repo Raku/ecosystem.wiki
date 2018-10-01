@@ -20,4 +20,5 @@ If you want to participate as a contributor:
 
 People who participate in Hacktoberfest (and do enough PRs) will likely receive a T-shirt from DigitalOcean. *One* person (that makes most/best PRs) for the Squashathon will receive a plush camelia:
 
-![plush camelia](https://pbs.twimg.com/media/Dd6ObI_U0AA0O7U.jpg:large)
+![plush camelia](https://user-images.githubusercontent.com/5507503/46286803-2f539b80-c589-11e8-8d21-c04336a62cb4.png)
+([album](https://www.flickr.com/photos/wendyga/sets/72157673975955358))
