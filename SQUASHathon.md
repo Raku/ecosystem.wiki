@@ -6,9 +6,9 @@ and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
 * If you want to participate as a contributor:
-[[https://github.com/perl6/ecosystem/wiki/SQUASHathon#contributors Contributors]]
+[Contributors](#contributors)
 * If you want to participate as a module maintainer:
-[[https://github.com/perl6/ecosystem/wiki/SQUASHathon#contributors Module maintainers]]
+[Module maintainers](#module-maintainers)
 
 ### Contributors
 If you want to participate as a contributor:
