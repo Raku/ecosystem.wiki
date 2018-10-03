@@ -6,9 +6,9 @@ and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
 * If you want to participate as a contributor:
-[Contributors](#contributors)
+[**Contributors**](#contributors)
 * If you want to participate as a module maintainer:
-[Module maintainers](#module-maintainers)
+[**Module maintainers**](#module-maintainers)
 
 ### Contributors
 If you want to participate as a contributor:
