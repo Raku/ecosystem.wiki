@@ -9,6 +9,7 @@ with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 [**Contributors**](#contributors)
 * If you want to participate as a module maintainer:
 [**Module maintainers**](#module-maintainers)
+* Frequently Asked Questions
 
 ### Contributors
 If you want to participate as a contributor:
@@ -41,3 +42,24 @@ During that time, every code or repo change will be broadcast to
 [the #perl6 IRC channel](https://webchat.freenode.net/?channels=#perl6). Hang
 around as much (or little) as you want, ask/answer questions, help
 others or ask for help.
+
+
+### FAQ
+
+
+#### What's the difference between SQUASHathon and Hacktoberfest?
+
+[SQUASHathon](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day) is a 1 day (50-hours)
+long event organized by Perl 6 community every month (on a first Saturday of every month).
+Hacktoberfest is an event organized by DigitalOcean every year (in October).
+
+So it just happens that if you participate in SQUASHathon you're also participating
+in Hacktoberfest, as long as you follow [their rules](https://hacktoberfest.digitalocean.com/).
+
+
+#### Can I participate only in the SQUASHathon or in the Hacktoberfest?
+
+Yes.
+
+* As a maintainer: if you don't create a webhook, you're not participating in the SQUASHathon. If you don't add `hacktoberfest` labels to your issues, then you're not participating in Hacktoberfest.
+* As a contributor: just follow or don't follow the rules of a corresponding event.
