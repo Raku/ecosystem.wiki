@@ -13,8 +13,18 @@ with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
 ### Contributors
 If you want to participate as a contributor:
-* Read info on https://hacktoberfest.digitalocean.com/#gettingstarted
-* See issues marked with `hacktoberfest` label: https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues (some of the repositories listed there may be participating in the Hacktoberfest but not in the Squashathon, we will fix that shortly)
+* Although this page is for the SQUASHathon, it is also advised to take a look at the rules of Hacktoberfest: https://hacktoberfest.digitalocean.com/#gettingstarted (there are also many good advices)
+* Look at the issues of participating repositories and try to contribute.
+* Any contribution counts (even filing a ticket), but PRs are the most valuable. For Hacktoberfest: only PRs are counted.
+
+Participating repos:
+* https://github.com/FCO/Red/issues
+* https://github.com/JJ/p6-algorithm-evolutionary-simple/issues
+* https://github.com/JJ/p6-math-constants/issues
+* https://github.com/perl6/whateverable/issues
+
+There is also a list of issues marked with `hacktoberfest` label: https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues.
+But keep in mind that some of the repositories listed there may be participating in the Hacktoberfest but not in the SQUASHathon.
 
 #### Prizes
 * *Every* squashathon contributor gets free *virtual* pizza!
