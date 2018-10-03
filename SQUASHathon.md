@@ -22,6 +22,7 @@ Participating repos:
 * https://github.com/JJ/p6-algorithm-evolutionary-simple/issues
 * https://github.com/JJ/p6-math-constants/issues
 * https://github.com/perl6/whateverable/issues
+* … More to come! (add your module here!)
 
 There is also a list of issues marked with `hacktoberfest` label: https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues.
 But keep in mind that some of the repositories listed there may be participating in the Hacktoberfest but not in the SQUASHathon.
