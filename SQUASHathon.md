@@ -17,7 +17,7 @@ If you want to participate as a contributor:
 * Look at the issues of participating repositories and try to contribute.
 * Any contribution counts (even filing a ticket), but PRs are the most valuable. For Hacktoberfest: only PRs are counted.
 
-Participating repos:
+#### Participating repos:
 * https://github.com/FCO/Red/issues
 * https://github.com/JJ/p6-algorithm-evolutionary-simple/issues
 * https://github.com/JJ/p6-math-constants/issues
