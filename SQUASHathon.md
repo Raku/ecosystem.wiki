@@ -5,8 +5,19 @@ The Perl 6 community celebrates a
 and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
+### Contributors
+If you want to participate as a contributor:
+* Read info on https://hacktoberfest.digitalocean.com/#gettingstarted
+* See issues marked with `hacktoberfest` label: https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues (some of the repositories listed there may be participating in the Hacktoberfest but not in the Squashathon, we will fix that shortly)
+
+Contributors who participate in Hacktoberfest (and do enough PRs) will likely receive a T-shirt from DigitalOcean. *One* person (that makes most/best PRs) for the Squashathon will receive a plush camelia:
+
+![plush camelia](https://user-images.githubusercontent.com/5507503/46286803-2f539b80-c589-11e8-8d21-c04336a62cb4.png)
+([album](https://www.flickr.com/photos/wendyga/sets/72157673975955358))
+
+
 ### Module maintainers
-If you have modules written in Perl 6, consider
+If you have modules written in Perl 6, consider
 participating. To join you should:
 * Follow the steps on https://hacktoberfest.digitalocean.com/#gettingstarted
 * Add a webhook in your repo to http://whateverable.6lang.org:4243/ with content type: `application/json`, `Send me everything` and secret `squashathon`.
@@ -22,16 +33,4 @@ This webhook will be active during the SQUASHathon on Saturday 6th. All timezone
 During that time, every code or repo change will be broadcast to
 [the #perl6 IRC channel](https://webchat.freenode.net/?channels=#perl6). Hang
 around as much (or little) as you want, ask/answer questions, help
-others or ask for help. 
-
-
-
-### Contributors
-If you want to participate as a contributor:
-* Read info on https://hacktoberfest.digitalocean.com/#gettingstarted
-* See issues marked with `hacktoberfest` label: https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues (some of the repositories listed there may be participating in the Hacktoberfest but not in the Squashathon, we will fix that shortly)
-
-Contributors who participate in Hacktoberfest (and do enough PRs) will likely receive a T-shirt from DigitalOcean. *One* person (that makes most/best PRs) for the Squashathon will receive a plush camelia:
-
-![plush camelia](https://user-images.githubusercontent.com/5507503/46286803-2f539b80-c589-11e8-8d21-c04336a62cb4.png)
-([album](https://www.flickr.com/photos/wendyga/sets/72157673975955358))
+others or ask for help.
