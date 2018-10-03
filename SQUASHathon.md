@@ -9,7 +9,7 @@ with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 [**Contributors**](#contributors)
 * If you want to participate as a module maintainer:
 [**Module maintainers**](#module-maintainers)
-* Frequently Asked Questions
+* [Frequently Asked Questions](#faq)
 
 ### Contributors
 If you want to participate as a contributor:
