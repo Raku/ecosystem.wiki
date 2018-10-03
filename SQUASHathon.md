@@ -5,7 +5,7 @@ The Perl 6 community celebrates a
 and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
-### Maintainers
+### Module maintainers
 If you have modules written in Perl 6, consider
 participating. To join you should:
 * Follow the steps on https://hacktoberfest.digitalocean.com/#gettingstarted
