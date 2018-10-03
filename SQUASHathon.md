@@ -1,17 +1,30 @@
 ## Ecosystem SQUASHathon
 
-The Perl 6 community celebrates a [monthly bug squash (long)
-day](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day),
+The Perl 6 community celebrates a
+[monthly bug squash day](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day),
 and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
 ### Maintainers
-If you have modules or other projects written in Perl 6, consider
+If you have modules written in Perl 6, consider
 participating. To join you should:
 * Follow the steps on https://hacktoberfest.digitalocean.com/#gettingstarted
-* Add a webhook in your repo to http://whateverable.6lang.org:4243/ with content type: `application/json`, `Send me everything` and secret `squashathon`. The bot on [#perl6 channel](https://docs.perl6.org/webchat.html) should announce that the webhook is now set up correctly. If it doesn't, please let us know.
+* Add a webhook in your repo to http://whateverable.6lang.org:4243/ with content type: `application/json`, `Send me everything` and secret `squashathon`.
+<br>![image](https://user-images.githubusercontent.com/5507503/46384999-261a1a00-c6c2-11e8-9c1b-7295736d4004.png)
+* The bot on [#perl6 channel](https://docs.perl6.org/webchat.html) should
+announce that the webhook is now set up correctly. If it doesn't, please let
+us know.
+![image](https://user-images.githubusercontent.com/5507503/46385036-6aa5b580-c6c2-11e8-9a7c-10a20c65fc2c.png)
 
 That's it! Please be ready to help contributors and merge their PRs.
+
+This webhook will be active during the SQUASHathon on Saturday 6th. All timezones included (UTC-12⌁UTC+14), so effectively it will be on `2018-10-05 10:00`…`2018-10-05 12:00`.
+During that time, every code or repo change will be broadcast to
+[the #perl6 IRC channel](https://webchat.freenode.net/?channels=#perl6). Hang
+around as much (or little) as you want, ask/answer questions, help
+others or ask for help. 
+
+
 
 ### Contributors
 If you want to participate as a contributor:
