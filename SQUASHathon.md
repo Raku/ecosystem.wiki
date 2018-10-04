@@ -22,6 +22,7 @@ If you want to participate as a contributor:
 * https://github.com/JJ/p6-algorithm-evolutionary-simple/issues
 * https://github.com/JJ/p6-math-constants/issues
 * https://github.com/perl6/whateverable/issues
+* https://github.com/perl6-community-modules/uri/issues
 * … More to come! (add your module here!)
 
 There is also a list of [issues marked with `hacktoberfest` label](https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues).
