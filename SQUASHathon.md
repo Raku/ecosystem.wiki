@@ -69,7 +69,7 @@ So it just happens that if you participate in SQUASHathon you're also participat
 in Hacktoberfest, as long as you follow [their rules](https://hacktoberfest.digitalocean.com/).
 
 
-#### Can I participate only in the SQUASHathon or in the Hacktoberfest?
+#### Can I participate only in the SQUASHathon or only in the Hacktoberfest?
 
 Yes.
 
