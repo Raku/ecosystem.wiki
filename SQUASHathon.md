@@ -4,6 +4,7 @@ The Perl 6 community celebrates a
 [monthly bug squash day](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day),
 and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
+The SQUASHathon will be on Saturday (October 6th). All timezones included (UTC-12⌁UTC+14), so effectively it will be on 2018-10-05 10:00…2018-10-05 12:00.
 
 * If you want to participate as a contributor:
 [**Contributors**](#contributors)
