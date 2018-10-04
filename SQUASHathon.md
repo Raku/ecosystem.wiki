@@ -5,7 +5,7 @@ The Perl 6 community celebrates a
 and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
-The SQUASHathon will be on Saturday (October 6th). All timezones included (UTC-12⌁UTC+14), so effectively it will be on will begin at `2018-10-05T10:00Z` and end at `2018-10-05T12:00Z`.
+The SQUASHathon will be on Saturday (October 6th). All timezones included (UTC-12⌁UTC+14), so effectively it will begin at `2018-10-05T10:00Z` and end at `2018-10-05T12:00Z`.
 
 * If you want to participate as a contributor:
 [**Contributors**](#contributors)
