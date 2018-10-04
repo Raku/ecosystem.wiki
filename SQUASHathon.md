@@ -5,7 +5,7 @@ The Perl 6 community celebrates a
 and we make the one in October coincide
 with [the Hacktoberfest](https://hacktoberfest.digitalocean.com/).
 
-The SQUASHathon will be on Saturday (October 6th). All timezones included (UTC-12⌁UTC+14), so effectively it will be on 2018-10-05 10:00…2018-10-05 12:00.
+The SQUASHathon will be on Saturday (October 6th). All timezones included (UTC-12⌁UTC+14), so effectively it will be on will begin at `2018-10-05T10:00:00+00:00` and end at `2018-10-05T12:00:00+00:00`.
 
 * If you want to participate as a contributor:
 [**Contributors**](#contributors)
@@ -51,7 +51,7 @@ us know.
 
 That's it! Please be ready to help contributors and merge their PRs.
 
-This webhook will be active during the SQUASHathon on Saturday 6th. All timezones included (UTC-12⌁UTC+14), so effectively it will be on `2018-10-05 10:00`…`2018-10-05 12:00`.
+This webhook will be active during the SQUASHathon on Saturday 6th. All timezones included (UTC-12⌁UTC+14), so effectively it will be on `2018-10-05T10:00:00+00:00`…`2018-10-05T12:00:00+00:00`.
 During that time, every code or repo change will be broadcast to
 [the #perl6 IRC channel](https://webchat.freenode.net/?channels=#perl6). Hang
 around as much (or little) as you want, ask/answer questions, help
