@@ -29,6 +29,7 @@ If you want to participate as a contributor:
 * https://github.com/FCO/Test-Fuzz/issues
 * https://github.com/perl6/DBIish/issues
 * https://github.com/FCO/6pm/issues
+* https://github.com/timo/SDL2_raw-p6/issues
 * … More to come! ([add your module here!](#module-maintainers))
 
 There is also a list of [issues marked with `hacktoberfest` label](https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues).
