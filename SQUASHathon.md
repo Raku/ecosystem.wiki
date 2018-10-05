@@ -31,6 +31,7 @@ If you want to participate as a contributor:
 * https://github.com/FCO/6pm/issues
 * https://github.com/timo/SDL2_raw-p6/issues
 * https://github.com/timo/json_fast/issues
+* https://github.com/lizmat/P5pack/issues
 * … More to come! ([add your module here!](#module-maintainers))
 
 There is also a list of [issues marked with `hacktoberfest` label](https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues).
