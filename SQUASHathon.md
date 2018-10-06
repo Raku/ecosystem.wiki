@@ -33,6 +33,7 @@ If you want to participate as a contributor:
 * https://github.com/timo/json_fast/issues
 * https://github.com/lizmat/P5pack/issues
 * https://github.com/kaiepi/p6-Net-Telnet/issues
+* https://github.com/perl6/p6-sake/issues
 * … More to come! ([add your module here!](#module-maintainers))
 
 There is also a list of [issues marked with `hacktoberfest` label](https://github.com/search?l=Perl6&q=label%3Ahacktoberfest+state%3Aopen+type%3Aissue&type=Issues).
