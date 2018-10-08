@@ -1,5 +1,7 @@
 ## Ecosystem SQUASHathon
 
+## This event is over! See [results](#results).
+
 The Perl 6 community celebrates a
 [monthly bug squash day](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day),
 and we make the one in October coincide
@@ -86,3 +88,17 @@ Yes.
 
 * As a maintainer: if you don't create a webhook, you're not participating in the SQUASHathon. If you don't add `hacktoberfest` labels to your issues, then you're not participating in Hacktoberfest.
 * As a contributor: just follow or don't follow the rules of a corresponding event.
+
+
+## Results
+This event is over! 👍👍 to all participants! We hope there was enough virtual pizza for everyone.
+
+In total there were 18 participants and 21 pull requests, as well as other contributions (comments, tickets, commits).
+
+Full log reported by the bot is [available here](https://gist.github.com/Whateverable/e791b677a4f9a144590cefa6d20bc49d).
+Same log but sorted **alphabetically** [is here](https://gist.github.com/AlexDaniel/bfceb2756155ab57c35b8c7c1ea7d6dd).
+
+🎉🎉🎉 And the winner is [@JJ](https://github.com/JJ/) 🎉🎉🎉
+Please contact [@lizmat](https://github.com/lizmat/) to get your well-deserved camelia!
+
+Among other contributions during the event, @JJ did 8 pull requests and also merged some in their own repos. Great job!
