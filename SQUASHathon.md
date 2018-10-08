@@ -101,4 +101,4 @@ Same log but sorted **alphabetically** [is here](https://gist.github.com/AlexDan
 🎉🎉🎉 And the winner is [@JJ](https://github.com/JJ/) 🎉🎉🎉<br>
 Please contact [@lizmat](https://github.com/lizmat/) to get your well-deserved camelia!
 
-Among other contributions during the event, @JJ did 8 pull requests and also merged some in their own repos. Great job!
+Among other contributions during the event, [@JJ](https://github.com/JJ/) did 8 pull requests and also merged some in their own repos. Great job!
