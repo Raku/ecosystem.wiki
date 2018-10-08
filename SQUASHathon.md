@@ -98,7 +98,7 @@ In total there were 18 participants and 21 pull requests. Other contributions (c
 Full log reported by the bot is [available here](https://gist.github.com/Whateverable/e791b677a4f9a144590cefa6d20bc49d).
 Same log but sorted **alphabetically** [is here](https://gist.github.com/AlexDaniel/bfceb2756155ab57c35b8c7c1ea7d6dd).
 
-🎉🎉🎉 And the winner is [@JJ](https://github.com/JJ/) 🎉🎉🎉
+🎉🎉🎉 And the winner is [@JJ](https://github.com/JJ/) 🎉🎉🎉<br>
 Please contact [@lizmat](https://github.com/lizmat/) to get your well-deserved camelia!
 
 Among other contributions during the event, @JJ did 8 pull requests and also merged some in their own repos. Great job!
