@@ -105,6 +105,6 @@ Full log reported by the bot is [available here](https://gist.github.com/Whateve
 Same log but sorted **alphabetically** [is here](https://gist.github.com/AlexDaniel/bfceb2756155ab57c35b8c7c1ea7d6dd).
 
 🎉🎉🎉 And the winner is [@JJ](https://github.com/JJ/) 🎉🎉🎉<br>
-Please contact [@lizmat](https://github.com/lizmat/) to get your well-deserved camelia!
+Please contact [@lizmat](https://github.com/lizmat/) to get your well-deserved stuffed camelia!
 
 Among other contributions during the event, [@JJ](https://github.com/JJ/) did 8 pull requests and also merged some in their own repos. Great job!
