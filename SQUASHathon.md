@@ -93,7 +93,7 @@ Yes.
 ## Results
 This event is over! 👍👍 to all participants! We hope there was enough virtual pizza for everyone.
 
-In total there were 18 participants and 21 pull requests, as well as other contributions (comments, tickets, commits).
+In total there were 18 participants and 21 pull requests. Other contributions (comments, tickets, commits) were also considered.
 
 Full log reported by the bot is [available here](https://gist.github.com/Whateverable/e791b677a4f9a144590cefa6d20bc49d).
 Same log but sorted **alphabetically** [is here](https://gist.github.com/AlexDaniel/bfceb2756155ab57c35b8c7c1ea7d6dd).
