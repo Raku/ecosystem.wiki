@@ -1,6 +1,10 @@
 ## Ecosystem SQUASHathon
 
-## This event is over! See [results](#results).
+<br>
+
+**This event is over! See [results](#results).**
+
+<br>
 
 The Perl 6 community celebrates a
 [monthly bug squash day](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day),
